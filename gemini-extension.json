@@ -1,0 +1,8 @@
+{
+  "name": "mediastrata",
+  "version": "1.0.0",
+  "description": "Dub your videos into other languages: upload, review the transcript, cast voices, approve the price and fetch the results.",
+  "mcpServers": {
+    "mediastrata": { "httpUrl": "https://mediastrata.pro/mcp" }
+  }
+}
