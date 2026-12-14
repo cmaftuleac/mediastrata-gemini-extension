@@ -27,6 +27,12 @@ To sign in again later, run `/mcp auth mediastrata` in Gemini CLI.
 
 Full tool reference: https://mediastrata.pro/docs/mcp
 
+## Try it on Glama
+
+[![MediaStrata MCP connector](https://glama.ai/mcp/connectors/pro.mediastrata/mediastrata/badges/score.svg)](https://glama.ai/mcp/connectors/pro.mediastrata/mediastrata)
+
+MediaStrata's server is listed on Glama: https://glama.ai/mcp/connectors/pro.mediastrata/mediastrata. There you can see its tools, test the server online in the [MCP Inspector](https://glama.ai/mcp/inspector), and check its security and quality score.
+
 ## Support
 
 support@mediastrata.pro. Terms: https://mediastrata.pro/terms. Privacy: https://mediastrata.pro/privacy.
